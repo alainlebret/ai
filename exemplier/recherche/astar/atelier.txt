@@ -1,0 +1,19 @@
+S G
+7
+S 4
+A 3
+B 1
+C 2
+D 1
+X 2
+G 0
+9
+S A 1
+S B 6
+A C 1
+B C 1
+B G 3
+C S 1
+C X 1
+C D 1
+D G 1

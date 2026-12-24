@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these examples, please cite them as below. / Si vous utilisez ces exemples, merci de les citer ainsi."
+type: software
+title: "Artificial intelligence examples for teaching"
+authors:
+  - family-names: Lebret
+    given-names: Alain
+    affiliation: ENSICAEN
+license: Apache-2.0
+repository-code: "https://github.com/alainlebret/ai"
+keywords:
+  - artificial intelligence
+  - graph search
+  - reinforcement learning
+  - teaching
